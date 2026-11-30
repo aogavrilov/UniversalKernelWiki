@@ -1,0 +1,1743 @@
+{
+ "version": 1,
+ "pages": [
+  {
+   "id": "hw-2sm-cooperative",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "Two-CTA Cooperative MMA",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/2sm-cooperative.md"
+  },
+  {
+   "id": "hw-clc",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "Cluster Launch Control (CLC)",
+   "arch": [
+    "sm100",
+    "sm103",
+    "sm110",
+    "sm120",
+    "sm121"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/clc.md"
+  },
+  {
+   "id": "hw-mbarrier",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "mbarrier (Memory Barrier Primitives)",
+   "arch": [
+    "sm100",
+    "sm100a",
+    "sm90",
+    "sm90a",
+    "sm80"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/mbarrier.md"
+  },
+  {
+   "id": "hw-nvfp4",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "NVFP4 and block-scaled narrow precision",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/nvfp4.md"
+  },
+  {
+   "id": "hw-pdl-gdc",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "Programmatic Dependent Launch / Grid Dependency Control",
+   "arch": [
+    "sm90",
+    "sm100",
+    "sm120"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/pdl-gdc.md"
+  },
+  {
+   "id": "hw-tcgen05-mma",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "tcgen05.mma — Fifth-Generation Tensor Core MMA",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/tcgen05-mma.md"
+  },
+  {
+   "id": "hw-tma",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "Tensor Memory Accelerator (TMA)",
+   "arch": [
+    "sm100",
+    "sm100a",
+    "sm90",
+    "sm90a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/tma.md"
+  },
+  {
+   "id": "hw-tmem",
+   "platform": "hopper-blackwell",
+   "type": "hardware",
+   "title": "Tensor Memory (TMEM)",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/hardware/tmem.md"
+  },
+  {
+   "id": "kernel-deepgemm",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "DeepGEMM — runtime-JIT tensor-core kernels",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/deepgemm.md"
+  },
+  {
+   "id": "kernel-flash-attention-4",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "FlashAttention-4",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/flash-attention-4.md"
+  },
+  {
+   "id": "kernel-flash-attention-sm100-mla-topk",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "FlashAttention SM100 MLA TopK Sparse Forward",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/flash-attention-sm100-mla-topk.md"
+  },
+  {
+   "id": "kernel-flashmla",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "FlashMLA attention kernels",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/flashmla.md"
+  },
+  {
+   "id": "kernel-fp8-block-scale-gemm",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "FP8 block-scale GEMM",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/fp8-block-scale-gemm.md"
+  },
+  {
+   "id": "kernel-fused-moe",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Fused MoE — Expert GEMM and Adjacent Operations",
+   "arch": [
+    "sm100",
+    "sm100a",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/fused-moe.md"
+  },
+  {
+   "id": "kernel-gated-delta-net",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Gated Delta Network kernels",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/gated-delta-net.md"
+  },
+  {
+   "id": "kernel-gated-dual-gemm",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Gated Dual GEMM (Gate-Up + Activation)",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/gated-dual-gemm.md"
+  },
+  {
+   "id": "kernel-grouped-gemm",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Grouped GEMM for MoE",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/grouped-gemm.md"
+  },
+  {
+   "id": "kernel-nsa",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Native Sparse Attention (NSA)",
+   "arch": [
+    "sm80"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/nsa.md"
+  },
+  {
+   "id": "kernel-nvfp4-gemm",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "NVFP4 GEMM",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/nvfp4-gemm.md"
+  },
+  {
+   "id": "kernel-nvfp4-gemv",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "NVFP4 batched GEMV",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/nvfp4-gemv.md"
+  },
+  {
+   "id": "kernel-sparse-mla",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "Sparse MLA",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/sparse-mla.md"
+  },
+  {
+   "id": "kernel-tensorrt-llm-blackwell-indexer",
+   "platform": "hopper-blackwell",
+   "type": "kernel",
+   "title": "TensorRT-LLM Blackwell FP4 DSA Indexer",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/kernels/tensorrt-llm-blackwell-indexer.md"
+  },
+  {
+   "id": "lang-cuda-cpp",
+   "platform": "hopper-blackwell",
+   "type": "language",
+   "title": "CUDA C++ for Blackwell Kernels",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/languages/cuda-cpp.md"
+  },
+  {
+   "id": "lang-cute-dsl",
+   "platform": "hopper-blackwell",
+   "type": "language",
+   "title": "CuTe DSL for Blackwell",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/languages/cute-dsl.md"
+  },
+  {
+   "id": "lang-ptx",
+   "platform": "hopper-blackwell",
+   "type": "language",
+   "title": "PTX for SM100",
+   "arch": [
+    "sm100",
+    "sm100a"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/languages/ptx-sm100.md"
+  },
+  {
+   "id": "lang-triton",
+   "platform": "hopper-blackwell",
+   "type": "language",
+   "title": "Triton on Blackwell",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "verified",
+   "path": "platforms/hopper-blackwell/wiki/languages/triton-blackwell.md"
+  },
+  {
+   "id": "migration-register-to-tmem",
+   "platform": "hopper-blackwell",
+   "type": "migration",
+   "title": "Register Accumulators to TMEM",
+   "arch": [],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/migration/register-to-tmem.md"
+  },
+  {
+   "id": "migration-wgmma-to-tcgen05",
+   "platform": "hopper-blackwell",
+   "type": "migration",
+   "title": "Migrating from wgmma to tcgen05",
+   "arch": [],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/migration/wgmma-to-tcgen05.md"
+  },
+  {
+   "id": "pattern-compute-bound",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Not Reaching Peak FLOPS",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/compute-bound.md"
+  },
+  {
+   "id": "pattern-low-sm-utilization",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Low SM Utilization",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/low-sm-utilization.md"
+  },
+  {
+   "id": "pattern-memory-bound",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Memory Bandwidth Bound",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/memory-bound.md"
+  },
+  {
+   "id": "pattern-moe-load-imbalance",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "MoE Expert Load Imbalance",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/moe-load-imbalance.md"
+  },
+  {
+   "id": "pattern-pipeline-stalls",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Pipeline Stalls",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/pipeline-stalls.md"
+  },
+  {
+   "id": "pattern-register-pressure",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Register Pressure — Low Occupancy",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/register-pressure.md"
+  },
+  {
+   "id": "pattern-tail-effect",
+   "platform": "hopper-blackwell",
+   "type": "pattern",
+   "title": "Tail Effect — Last Wave Underutilization",
+   "arch": [],
+   "confidence": "",
+   "path": "platforms/hopper-blackwell/wiki/patterns/tail-effect.md"
+  },
+  {
+   "id": "technique-cache-policy",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "PTX Cache Policy Differentiation",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/cache-policy.md"
+  },
+  {
+   "id": "technique-cccl-memory-primitives",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "CCCL CUB SM100 Scan Tuning",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/cccl-memory-primitives.md"
+  },
+  {
+   "id": "technique-chunk-parallelism",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Chunk-Based Parallelism for Linear Recurrent Models",
+   "arch": [
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/chunk-parallelism.md"
+  },
+  {
+   "id": "technique-double-buffering",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Double/Multi-Buffering Patterns",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/double-buffering.md"
+  },
+  {
+   "id": "technique-epilogue-fusion",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Epilogue fusion",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/epilogue-fusion.md"
+  },
+  {
+   "id": "technique-external-source-map-research",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "External Source-Map Research For Kernel Edits",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/external-source-map-research.md"
+  },
+  {
+   "id": "technique-fine-grained-quantization",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Fine-grained FP8/FP4 scaling",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/fine-grained-quantization.md"
+  },
+  {
+   "id": "technique-kernel-fusion",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Kernel fusion",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/kernel-fusion.md"
+  },
+  {
+   "id": "technique-persistent-kernels",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Persistent Kernels with Cluster Launch Control",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/persistent-kernels.md"
+  },
+  {
+   "id": "technique-ping-pong-scheduling",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Ping-Pong Scheduling",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/ping-pong-scheduling.md"
+  },
+  {
+   "id": "technique-pipeline-stages",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Software Pipelining and Multi-Stage Buffering",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/pipeline-stages.md"
+  },
+  {
+   "id": "technique-register-budgeting",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Register budgeting",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/register-budgeting.md"
+  },
+  {
+   "id": "technique-software-exp",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Software-Emulated Exponential",
+   "arch": [
+    "sm100"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/software-exp.md"
+  },
+  {
+   "id": "technique-swizzling",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Shared Memory Swizzling",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/swizzling.md"
+  },
+  {
+   "id": "technique-tile-scheduling",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Tile Scheduling Strategies",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/tile-scheduling.md"
+  },
+  {
+   "id": "technique-vectorized-loads",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Wide Vectorized Loads and Cache Policies",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/vectorized-loads.md"
+  },
+  {
+   "id": "technique-warp-specialization",
+   "platform": "hopper-blackwell",
+   "type": "technique",
+   "title": "Warp Specialization on Hopper and Blackwell",
+   "arch": [
+    "sm100",
+    "sm90"
+   ],
+   "confidence": "source-reported",
+   "path": "platforms/hopper-blackwell/wiki/techniques/warp-specialization.md"
+  },
+  {
+   "id": "hw-ada-sm89",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Ada Lovelace SM89 — RTX 4060–4090, RTX 6000 Ada, L4, L40, L40S, laptop RTX 40",
+   "arch": [
+    "sm89"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-ada-sm89.md"
+  },
+  {
+   "id": "hw-ampere-sm80-reference",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Ampere SM80 (A100, A30) as the reference for cp.async code — and how SM86/89/120 differ",
+   "arch": [
+    "sm80"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-ampere-sm80-reference.md"
+  },
+  {
+   "id": "hw-ampere-sm86-family",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Ampere SM86 family — RTX 3050–3090 Ti, RTX A2000–A6000, A2/A10/A40, laptop parts",
+   "arch": [
+    "sm86"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-ampere-sm86-family.md"
+  },
+  {
+   "id": "hw-arch-comparison",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Feature matrix SM60 → SM120 — what each small-GPU family can and cannot do",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-arch-comparison.md"
+  },
+  {
+   "id": "hw-blackwell-consumer-sm120",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Consumer / workstation Blackwell SM120 — RTX 5050–5090 and RTX PRO 6000 Blackwell",
+   "arch": [
+    "sm120"
+   ],
+   "confidence": "low",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-blackwell-consumer-sm120.md"
+  },
+  {
+   "id": "hw-cuda-toolchain-support",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "CUDA toolkit, driver, nvcc arch flags and framework wheels for sm_60 … sm_120",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-cuda-toolchain-support.md"
+  },
+  {
+   "id": "hw-gpu-spec-lookup",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "GPU spec table and gpu_info.py — how to look up SMs, bandwidth, FP32 peak and ridge point",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-gpu-spec-lookup.md"
+  },
+  {
+   "id": "hw-memory-hierarchy-legacy",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Memory hierarchy per architecture — registers, shared/L1, L2, DRAM, and what to budget",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-memory-hierarchy-legacy.md"
+  },
+  {
+   "id": "hw-pascal-sm60-sm61",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Pascal — Tesla P100 (SM60) and GTX 10xx / Titan X / P40 / P4 (SM61)",
+   "arch": [
+    "sm60",
+    "sm61"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-pascal-sm60-sm61.md"
+  },
+  {
+   "id": "hw-rtx3080-laptop-sm86",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "GeForce RTX 3080 Laptop GPU (Ampere GA104, SM86) — what the hardware gives you",
+   "arch": [
+    "sm86"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-rtx3080-laptop-sm86.md"
+  },
+  {
+   "id": "hw-t4-sm75",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Tesla T4 (Turing, TU104, SM75) — what the hardware gives you",
+   "arch": [
+    "sm75"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-t4-sm75.md"
+  },
+  {
+   "id": "hw-turing-geforce-sm75",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Turing GeForce / Quadro — RTX 20xx, Titan RTX and tensor-core-less GTX 16xx (SM75)",
+   "arch": [
+    "sm75"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-turing-geforce-sm75.md"
+  },
+  {
+   "id": "hw-v100-sm70",
+   "platform": "small-nvidia",
+   "type": "hardware",
+   "title": "Tesla V100 (Volta, GV100, SM70) — what the hardware gives you",
+   "arch": [
+    "sm70"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/hardware/hw-v100-sm70.md"
+  },
+  {
+   "id": "pat-decode-gemv-memory-bound",
+   "platform": "small-nvidia",
+   "type": "pattern",
+   "title": "LLM decode as a bandwidth-bound GEMV — ceilings and kernel shape for V100 / T4 / 3080 Laptop",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/patterns/pat-decode-gemv-memory-bound.md"
+  },
+  {
+   "id": "pat-gemm-tile-configs-by-arch",
+   "platform": "small-nvidia",
+   "type": "pattern",
+   "title": "Starting GEMM tile configurations for V100, T4 and RTX 3080 Laptop (FP16 in, FP32 acc)",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/patterns/pat-gemm-tile-configs-by-arch.md"
+  },
+  {
+   "id": "pat-roofline-and-bandwidth-budget",
+   "platform": "small-nvidia",
+   "type": "pattern",
+   "title": "Roofline numbers and bandwidth budgets for V100 / T4 / RTX 3080 Laptop",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/patterns/pat-roofline-and-bandwidth-budget.md"
+  },
+  {
+   "id": "pat-softmax-layernorm-fused",
+   "platform": "small-nvidia",
+   "type": "pattern",
+   "title": "Fused row softmax and LayerNorm in FP16 with FP32 statistics",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/patterns/pat-softmax-layernorm-fused.md"
+  },
+  {
+   "id": "tech-async-pipelining-without-cp-async",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Software pipelining on SM60–SM75 without cp.async — register-staged double buffering",
+   "arch": [
+    "sm60",
+    "sm61",
+    "sm70",
+    "sm75"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-async-pipelining-without-cp-async.md"
+  },
+  {
+   "id": "tech-attention-on-legacy-gpus",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Attention on V100 / T4 / 3080 Laptop — which kernels run where",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-attention-on-legacy-gpus.md"
+  },
+  {
+   "id": "tech-benchmarking-methodology",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Reliable kernel benchmarking on V100, T4 and a thermally limited laptop GPU",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-benchmarking-methodology.md"
+  },
+  {
+   "id": "tech-coalescing-vectorized-loads",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Coalescing and vectorized (128-bit) loads for bandwidth-bound kernels",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-coalescing-vectorized-loads.md"
+  },
+  {
+   "id": "tech-cp-async-sm86",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "cp.async multi-stage pipelines on SM86 (RTX 3080 Laptop) — and why it is not on SM70/75",
+   "arch": [
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-cp-async-sm86.md"
+  },
+  {
+   "id": "tech-cuda-core-paths-no-tensor-cores",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Kernels without tensor cores — Pascal (P100, GTX 10xx, P40) and GTX 16xx: FP32, half2 and dp4a",
+   "arch": [
+    "sm60",
+    "sm61",
+    "sm75"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-cuda-core-paths-no-tensor-cores.md"
+  },
+  {
+   "id": "tech-cutlass-cute-on-legacy",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "CUTLASS and CuTe on SM70 / SM75 / SM86",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-cutlass-cute-on-legacy.md"
+  },
+  {
+   "id": "tech-fp16-bf16-numerics-legacy",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "FP16 vs bf16 vs TF32 on V100 / T4 / 3080 Laptop — range, accumulation, loss scaling",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-fp16-bf16-numerics-legacy.md"
+  },
+  {
+   "id": "tech-fp8-fp4-ada-blackwell-consumer",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "FP8 on Ada (SM89) and FP8/FP6/FP4 block-scaled formats on consumer Blackwell (SM120)",
+   "arch": [
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "low",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-fp8-fp4-ada-blackwell-consumer.md"
+  },
+  {
+   "id": "tech-int8-int4-quantization-turing",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "INT8 / INT4 on T4, V100 and 3080 Laptop — dp4a, IMMA, weight-only quantization",
+   "arch": [
+    "sm61",
+    "sm70",
+    "sm75",
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-int8-int4-quantization-turing.md"
+  },
+  {
+   "id": "tech-ldmatrix-and-smem-layout",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "ldmatrix, shared-memory bank conflicts and XOR swizzling (SM75+; SM70 alternatives)",
+   "arch": [
+    "sm70",
+    "sm75",
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-ldmatrix-and-smem-layout.md"
+  },
+  {
+   "id": "tech-occupancy-registers-smem",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Occupancy, register pressure and shared-memory limits per GPU",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-occupancy-registers-smem.md"
+  },
+  {
+   "id": "tech-profiling-nsight-legacy",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Profiling with Nsight Compute / Systems on Volta, Turing and a laptop Ampere",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-profiling-nsight-legacy.md"
+  },
+  {
+   "id": "tech-sparsity-2-4-sm86",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "2:4 structured sparsity on SM86 (not on V100 / T4)",
+   "arch": [
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-sparsity-2-4-sm86.md"
+  },
+  {
+   "id": "tech-split-k-stream-k-and-wave-quantization",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Wave quantization, split-K and stream-K for 80 / 40 / 48 SM GPUs",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-split-k-stream-k-and-wave-quantization.md"
+  },
+  {
+   "id": "tech-tensor-core-mma-by-arch",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Tensor-core instructions per architecture — WMMA and mma.sync shapes, dtypes, fragment sizes",
+   "arch": [
+    "sm70",
+    "sm75",
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-tensor-core-mma-by-arch.md"
+  },
+  {
+   "id": "tech-triton-on-legacy-gpus",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Triton on V100 / T4 / 3080 Laptop — what works and what to check",
+   "arch": [
+    "all"
+   ],
+   "confidence": "low",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-triton-on-legacy-gpus.md"
+  },
+  {
+   "id": "tech-warp-shuffle-reductions",
+   "platform": "small-nvidia",
+   "type": "technique",
+   "title": "Warp shuffle reductions and independent thread scheduling (Volta+ rules)",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/techniques/tech-warp-shuffle-reductions.md"
+  },
+  {
+   "id": "ts-a100-training-low-utilization",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "A100 training low SM and tensor activity pre-launch audit",
+   "arch": [
+    "sm80"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-a100-training-low-utilization.md"
+  },
+  {
+   "id": "ts-bf16-slow-or-unsupported",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "bf16 slow, wrong or unsupported on V100 / T4",
+   "arch": [
+    "sm60",
+    "sm61",
+    "sm70",
+    "sm75"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-bf16-slow-or-unsupported.md"
+  },
+  {
+   "id": "ts-fp16-overflow-nan",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "inf / NaN in FP16 attention, norms and residuals (V100 / T4 where bf16 is unavailable)",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-fp16-overflow-nan.md"
+  },
+  {
+   "id": "ts-laptop-3080-power-thermal",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "RTX 3080 Laptop — variable TGP, Dynamic Boost, thermal throttling and wrong GPU selected",
+   "arch": [
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-laptop-3080-power-thermal.md"
+  },
+  {
+   "id": "ts-low-tensor-core-utilization",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "Low tensor-core utilization — alignment, layouts, wrong MMA shape, tail tiles",
+   "arch": [
+    "sm70",
+    "sm75",
+    "sm80",
+    "sm86",
+    "sm89",
+    "sm120"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-low-tensor-core-utilization.md"
+  },
+  {
+   "id": "ts-no-kernel-image-available",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "no kernel image is available for execution on the device\" and arch mismatches",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-no-kernel-image-available.md"
+  },
+  {
+   "id": "ts-t4-clock-throttling",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "T4 slower than expected — 70 W power cap, passive cooling and clock throttling",
+   "arch": [
+    "sm75"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-t4-clock-throttling.md"
+  },
+  {
+   "id": "ts-wsl2-windows-cuda-gotchas",
+   "platform": "small-nvidia",
+   "type": "troubleshooting",
+   "title": "CUDA on Windows and WSL2 with a laptop GPU — TDR, drivers, profiling counters, VRAM",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/small-nvidia/wiki/troubleshooting/ts-wsl2-windows-cuda-gotchas.md"
+  },
+  {
+   "id": "hw-amd-zen",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "AMD Zen 1 to Zen 5 — CCD/CCX topology, AVX-512 on Zen 4/5, X3D cache, EPYC NPS modes",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-amd-zen.md"
+  },
+  {
+   "id": "hw-apple-silicon",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Apple Silicon M1–M5 — P/E cores, NEON, 128-byte lines, unified memory, AMX coprocessor and SME on M4+",
+   "arch": [
+    "arm-neon",
+    "arm-sme"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-apple-silicon.md"
+  },
+  {
+   "id": "hw-arm-neoverse-graviton",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Arm Neoverse servers — N1/V1/V2/V3, AWS Graviton 2–5, NVIDIA Grace, Altra: SVE widths and cloud thread counts",
+   "arch": [
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-arm-neoverse-graviton.md"
+  },
+  {
+   "id": "hw-cpu-memory-hierarchy",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Cache, line size, page size and DRAM bandwidth per CPU family",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-cpu-memory-hierarchy.md"
+  },
+  {
+   "id": "hw-cpu-spec-lookup",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Per-CPU spec table (data/cpu-specs.csv) and the cpu_info.py lookup tool",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-cpu-spec-lookup.md"
+  },
+  {
+   "id": "hw-cpu-toolchain-support",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Compiler flags, ISA baselines, feature detection and OS requirements (x86-64 and AArch64)",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-cpu-toolchain-support.md"
+  },
+  {
+   "id": "hw-identify-your-cpu",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "How to identify the CPU, its tier and cache/NUMA topology on Linux, macOS and Windows",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/hardware/hw-identify-your-cpu.md"
+  },
+  {
+   "id": "hw-intel-core-client",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Intel Core client CPUs — Skylake to Panther Lake: AVX2/AVX-512 history, hybrid P/E cores, no-SMT generations",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-intel-core-client.md"
+  },
+  {
+   "id": "hw-intel-xeon-avx512-amx",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Intel Xeon — Skylake-SP to Granite Rapids: AVX-512 license effects, VNNI, bf16/fp16 and AMX tiles",
+   "arch": [
+    "x86-avx512",
+    "x86-amx"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-intel-xeon-avx512-amx.md"
+  },
+  {
+   "id": "hw-isa-comparison",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Feature matrix — which SIMD, dot-product and matrix extensions each CPU family has",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-isa-comparison.md"
+  },
+  {
+   "id": "hw-snapdragon-x-and-small-arm",
+   "platform": "cpu",
+   "type": "hardware",
+   "title": "Snapdragon X (Oryon) on Windows on Arm, Raspberry Pi 4/5 and other small Arm CPUs",
+   "arch": [
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/hardware/hw-snapdragon-x-and-small-arm.md"
+  },
+  {
+   "id": "pat-decode-gemv-memory-bound-cpu",
+   "platform": "cpu",
+   "type": "pattern",
+   "title": "LLM decode on CPU — tokens/s is a bandwidth budget (weights + KV cache), not a FLOPs budget",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/patterns/pat-decode-gemv-memory-bound-cpu.md"
+  },
+  {
+   "id": "pat-gemm-tile-configs-by-isa",
+   "platform": "cpu",
+   "type": "pattern",
+   "title": "GEMM register-tile and blocking configurations per ISA tier (starting points to tune)",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "x86-amx",
+    "arm-neon",
+    "arm-sve",
+    "arm-sme"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/patterns/pat-gemm-tile-configs-by-isa.md"
+  },
+  {
+   "id": "pat-int8-matmul-with-zero-points",
+   "platform": "cpu",
+   "type": "pattern",
+   "title": "int8 matmul end to end — unsigned-offset trick, zero points, int32 accumulation, dequantize epilogue",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "x86-amx",
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/patterns/pat-int8-matmul-with-zero-points.md"
+  },
+  {
+   "id": "pat-roofline-and-bandwidth-budget-cpu",
+   "platform": "cpu",
+   "type": "pattern",
+   "title": "CPU roofline — peak FLOPs, memory bandwidth, ridge points and how to budget a kernel",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/patterns/pat-roofline-and-bandwidth-budget-cpu.md"
+  },
+  {
+   "id": "tech-amx-tiles",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Intel AMX — enabling tiles on Linux, VNNI B layout, 2x2 tile blocking (bf16 and int8)",
+   "arch": [
+    "x86-amx"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-amx-tiles.md"
+  },
+  {
+   "id": "tech-arm-sme-streaming-mode",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Arm SME on Apple M4/M5 — streaming mode, the ZA array and FMOPA outer products",
+   "arch": [
+    "arm-sme"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/techniques/tech-arm-sme-streaming-mode.md"
+  },
+  {
+   "id": "tech-autovectorization-and-compiler-flags",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Auto-vectorization and compiler flags — what GCC/Clang/MSVC really generate, and how to check",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-autovectorization-and-compiler-flags.md"
+  },
+  {
+   "id": "tech-benchmarking-methodology-cpu",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Benchmarking CPU kernels — frequency, warm-up, noise, pinning, dead-code elimination",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-benchmarking-methodology-cpu.md"
+  },
+  {
+   "id": "tech-bf16-fp16-mixed-precision-cpu",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "bf16 and fp16 on CPUs — which hardware helps, conversion code, accumulate-in-fp32 rules",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "x86-amx",
+    "arm-neon",
+    "arm-sve",
+    "arm-sme"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/techniques/tech-bf16-fp16-mixed-precision-cpu.md"
+  },
+  {
+   "id": "tech-cache-blocking-and-tiling",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Cache blocking, tiling and stride aliasing — transpose and loop restructuring on CPUs",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-cache-blocking-and-tiling.md"
+  },
+  {
+   "id": "tech-gemm-microkernel-and-blocking",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "SGEMM on a CPU — BLIS-style five loops, packing, register-tile micro-kernel",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-gemm-microkernel-and-blocking.md"
+  },
+  {
+   "id": "tech-int8-vnni-dotprod-quantization",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "int8 dot products — VNNI, AVX-VNNI, Arm sdot/smmla, and the maddubs saturation trap",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "x86-amx",
+    "arm-neon",
+    "arm-sve",
+    "arm-sme"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-int8-vnni-dotprod-quantization.md"
+  },
+  {
+   "id": "tech-libraries-and-when-not-to-write-kernels",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Libraries first — BLAS, oneDNN, XNNPACK, KleidiAI, Accelerate, llama.cpp — and when a custom kernel is worth it",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/techniques/tech-libraries-and-when-not-to-write-kernels.md"
+  },
+  {
+   "id": "tech-portable-simd-highway",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Portable SIMD with Google Highway — one source, AVX2/AVX-512/NEON/SVE, dynamic dispatch",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-portable-simd-highway.md"
+  },
+  {
+   "id": "tech-prefetch-nontemporal-and-huge-pages",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Prefetching, non-temporal stores and huge pages (THP) — measured effects",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-prefetch-nontemporal-and-huge-pages.md"
+  },
+  {
+   "id": "tech-profiling-perf-vtune-uprof",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Profiling CPU kernels — perf, top-down analysis, VTune, AMD uProf, Instruments, likwid",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/techniques/tech-profiling-perf-vtune-uprof.md"
+  },
+  {
+   "id": "tech-reductions-and-numerics",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Reductions and numerics on CPUs — summation order, FMA contraction, FTZ/DAZ, bf16/fp16 rounding",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-reductions-and-numerics.md"
+  },
+  {
+   "id": "tech-runtime-dispatch-and-multiversioning",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Runtime ISA dispatch — target_clones, manual resolvers, per-ISA translation units, XCR0 and AMX permission",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-runtime-dispatch-and-multiversioning.md"
+  },
+  {
+   "id": "tech-simd-intrinsics-by-isa",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "SIMD intrinsics side by side — AVX2, AVX-512, NEON, SVE (load, FMA, reductions, tails, shuffles)",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-simd-intrinsics-by-isa.md"
+  },
+  {
+   "id": "tech-softmax-exp-elementwise-fusion",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Vectorized exp, fused softmax and elementwise epilogues on CPUs (AVX2, verified)",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "arm-neon"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-softmax-exp-elementwise-fusion.md"
+  },
+  {
+   "id": "tech-sve-vector-length-agnostic",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "SVE / SVE2 vector-length-agnostic loops — Graviton3 (256-bit), Graviton4 and Grace (128-bit)",
+   "arch": [
+    "arm-sve"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-sve-vector-length-agnostic.md"
+  },
+  {
+   "id": "tech-threading-openmp-affinity-numa",
+   "platform": "cpu",
+   "type": "technique",
+   "title": "Threading — OpenMP placement, first-touch, NUMA/CCD/SNC, hybrid P/E cores, SMT and cloud vCPUs",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/techniques/tech-threading-openmp-affinity-numa.md"
+  },
+  {
+   "id": "ts-accumulator-spills-and-register-pressure",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Micro-kernel 2–3x slower than expected — accumulators spilled to the stack (arrays of vectors, tile too big)",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-accumulator-spills-and-register-pressure.md"
+  },
+  {
+   "id": "ts-avx2-maddubs-saturation",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "int8 results wrong or lower-accuracy on AVX2 but right on VNNI — vpmaddubsw saturates",
+   "arch": [
+    "x86-avx2"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-avx2-maddubs-saturation.md"
+  },
+  {
+   "id": "ts-avx512-missing-on-hybrid-intel",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "AVX-512 not available\" on Intel Core — Alder/Raptor/Meteor/Arrow/Lunar Lake and Panther Lake have none",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-avx512-missing-on-hybrid-intel.md"
+  },
+  {
+   "id": "ts-cpu-laptop-power-thermal",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Laptop and mobile CPUs — performance drops after seconds, on battery, or under wide-vector load",
+   "arch": [
+    "all"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-cpu-laptop-power-thermal.md"
+  },
+  {
+   "id": "ts-denormal-slowdowns",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Sudden 10–100x slowdown on tiny values — subnormal (denormal) arithmetic and FTZ/DAZ",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-denormal-slowdowns.md"
+  },
+  {
+   "id": "ts-false-sharing-and-line-size",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "False sharing — threads slow each other down on adjacent data (64 B x86, 128 B Apple)",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-false-sharing-and-line-size.md"
+  },
+  {
+   "id": "ts-illegal-instruction-sigill",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Illegal instruction\" (SIGILL / 0xC000001D) — the binary uses an ISA extension the CPU or OS does not provide",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-illegal-instruction-sigill.md"
+  },
+  {
+   "id": "ts-numa-and-ccd-misplacement",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Multi-socket / multi-CCD scaling stalls — NUMA first-touch, interleaving, SNC/NPS modes, VM topology",
+   "arch": [
+    "x86-avx2",
+    "x86-avx512",
+    "x86-amx",
+    "arm-neon",
+    "arm-sve"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-numa-and-ccd-misplacement.md"
+  },
+  {
+   "id": "ts-slower-than-blas-library",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "My CPU kernel is several times slower than OpenBLAS / MKL / Accelerate — a checklist",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-slower-than-blas-library.md"
+  },
+  {
+   "id": "ts-thread-oversubscription",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "Too many threads — BLAS x OpenMP nesting, container CPU quotas, cloud vCPUs, spin-waiting",
+   "arch": [
+    "all"
+   ],
+   "confidence": "high",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-thread-oversubscription.md"
+  },
+  {
+   "id": "ts-x86-emulation-on-arm",
+   "platform": "cpu",
+   "type": "troubleshooting",
+   "title": "x86 code running emulated on Arm — Rosetta 2, Windows Prism, Docker amd64",
+   "arch": [
+    "arm-neon",
+    "arm-sme"
+   ],
+   "confidence": "medium",
+   "path": "platforms/cpu/wiki/troubleshooting/ts-x86-emulation-on-arm.md"
+  },
+  {
+   "id": "bridge-evidence-and-confidence",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "How much to trust a page — the three evidence regimes, their confidence scales, and how to cite across them",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "high",
+   "path": "bridge/bridge-evidence-and-confidence.md"
+  },
+  {
+   "id": "bridge-grace-gpu-superchips",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "GH200 / GB200 / GB300 — a Grace Arm CPU next to a Hopper or Blackwell GPU: which wiki covers which half, and what is not covered",
+   "arch": [
+    "hopper-blackwell",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-grace-gpu-superchips.md"
+  },
+  {
+   "id": "bridge-llm-decode-bandwidth-ceiling",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "LLM decode ceiling — tokens/s = bandwidth / bytes read, on a CPU, a 24 GB card and an HBM GPU",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-llm-decode-bandwidth-ceiling.md"
+  },
+  {
+   "id": "bridge-porting-between-gpu-and-cpu",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "Porting or dispatching a kernel between GPU and CPU — decide, translate the plan, match the numerics, benchmark both fairly",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-porting-between-gpu-and-cpu.md"
+  },
+  {
+   "id": "bridge-quantization-ladders",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "Low-precision ladders side by side — bf16/fp16, int8, int4, fp8, fp6/fp4 on CPUs, small GPUs and Hopper/Blackwell",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-quantization-ladders.md"
+  },
+  {
+   "id": "bridge-roofline-across-platforms",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "One roofline across CPUs, small GPUs and datacenter GPUs — ridge points, like-for-like peaks, crossover batch size",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-roofline-across-platforms.md"
+  },
+  {
+   "id": "bridge-simt-simd-concept-map",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "GPU (SIMT) ↔ CPU (SIMD) concept map — warp, shared memory, registers, tensor core, coalescing, occupancy",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "medium",
+   "path": "bridge/bridge-simt-simd-concept-map.md"
+  },
+  {
+   "id": "bridge-which-platform",
+   "platform": "bridge",
+   "type": "bridge",
+   "title": "Which wiki answers which hardware — device-to-platform map and the ambiguous cases",
+   "arch": [
+    "hopper-blackwell",
+    "small-nvidia",
+    "cpu"
+   ],
+   "confidence": "high",
+   "path": "bridge/bridge-which-platform.md"
+  }
+ ]
+}

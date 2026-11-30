@@ -1,0 +1,46 @@
+# Routing terms for scripts/kw.py  (lowercase; words are split on non-alphanumerics, so "cp.async" and "sm_90a" are written as they are normally typed)
+#
+# Format:   <platform> | <strong|family|weak> | term, term, ...
+#   strong = a device, architecture or technology that exists on exactly this platform (score 3). If any strong term matches, only
+#            platforms with a strong match are searched.
+#   family = a family name shared by several platforms ("blackwell"); used only when no strong term matched, then every platform listing it is searched
+#   weak   = generic vocabulary that merely suggests the platform (score 1). Used only when nothing strong matched; ties search all tied platforms.
+# Extra strong terms are derived at run time from the alias files of small-nvidia and cpu and from the three spec tables
+# (platforms/small-nvidia/data/aliases.txt, platforms/cpu/data/aliases.txt, data/*.csv). Aliases of two letters or fewer
+# (m1, v2, a2, ...) and pure numbers (except RTX model numbers) are ignored there, because they are too ambiguous in free text.
+#
+hopper-blackwell | family | blackwell
+small-nvidia | family | blackwell
+
+# note lines:  note | <term> | <text printed by `kw.py where` when the term matched>
+# oos lines:   oos | <terms> - hardware or software outside the scope of this skill; `where` / `query` print an out-of-scope note when one matches
+
+hopper-blackwell | strong | hopper, b100, p5, p5e, p5en, p6, a3 highgpu, a3 megagpu, a3 ultragpu, a4 highgpu, h100, h200, h800, h20, gh200, sm90, sm 90, sm90a, sm 90a, b200, b300, gb200, gb300, nvl72, hgx, sm100, sm100a, sm100f, sm103, sm 100, sm 103
+hopper-blackwell | strong | datacenter blackwell, data center blackwell, blackwell datacenter, blackwell data center, blackwell b200
+hopper-blackwell | strong | tcgen05, tmem, tensor memory, wgmma, umma, tma, tensor memory accelerator, clc, cluster launch control, cta group, 2sm, 2 sm cooperative
+hopper-blackwell | strong | deepgemm, flashmla, flash attention 4, fa4, flashinfer, cute dsl, cutedsl, pdl, programmatic dependent launch
+hopper-blackwell | weak   | flash attention, flashattention, warp specialization, ping pong, persistent kernel, grouped gemm, fused moe, moe, mla, nvfp4, mxfp4, fp4, fp8, block scaling, cutlass, cute
+
+small-nvidia | strong | rtx, geforce, gtx, quadro, rtx pro, volta, ampere, ada lovelace, titan rtx, titan v, titan x, titan xp, turing gpu, turing architecture, pascal gpu, pascal architecture, ada gpu, ada architecture, a10g, g4dn, g5, g6, g6e, p3, p4d, p4de
+small-nvidia | weak   | titan, pascal, turing, ada
+small-nvidia | strong | wmma, ldmatrix, dp4a, cp.async, mma.sync
+small-nvidia | weak   | laptop gpu, nvidia laptop, nvcc, 2:4 sparsity, nsight compute, nsight, ncu, wsl2, nvfp4, mxfp4, fp4, fp8, cutlass, cute, flash attention, flashattention
+
+cpu | strong | avx, avx2, avx512, avx 512, amx, neon, sve, sve2, sme, sme2, vnni, avx vnni, sdot, smmla, i8mm, bfmmla, fmopa
+cpu | strong | x86, x86 64, amd64, aarch64, arm64, armv8, armv9, apple silicon, xeon, epyc, ryzen, threadripper, core ultra, graviton, neoverse, snapdragon, oryon, raspberry pi, cortex
+cpu | strong | arm, core i3, core i5, core i7, core i9, ampere altra, altra, ampereone, strix halo, nova lake, avx10, apx, macbook, mac mini, mac studio, imac, kunpeng, a64fx, cobalt, эпик, ксеон, райзен, c6i, c6a, c6g, c7i, c7a, c7g, c8g, c8i, m6i, m6g, m7i, m7a, m7g, m8g, r6i, r7i, r7g, r8g
+cpu | strong | openmp, numa, hyperthreading, openblas, mkl, onednn, blis, xnnpack, kleidiai, llama.cpp, ggml, google highway, hwy
+cpu | weak   | smt, highway, cpu, cpus, processor, simd, intrinsics, cache blocking, thread affinity, vectorization, autovectorization, процессор, цпу
+gpu-generic | weak | gpu, gpus, cuda, ptx, triton, tensor core, tensor cores, warp, warps, thread block, shared memory, bank conflict, bank conflicts, occupancy, nvidia, видеокарта, гпу
+# gpu-generic expands to a weak signal for BOTH hopper-blackwell and small-nvidia
+
+cpu | weak | gh200, gb200, gb300, grace
+gpu-generic | weak | графический процессор, графическая карта, видеопамять
+note | gh200 | GH200 / GB200 / GB300 pair NVIDIA Grace CPU cores with a Hopper/Blackwell GPU: GPU kernels -> hopper-blackwell, host-side CPU kernels -> cpu (tier arm-sve, Neoverse V2).
+note | gb200 | GH200 / GB200 / GB300 pair NVIDIA Grace CPU cores with a Hopper/Blackwell GPU: GPU kernels -> hopper-blackwell, host-side CPU kernels -> cpu (tier arm-sve, Neoverse V2).
+note | gb300 | GH200 / GB200 / GB300 pair NVIDIA Grace CPU cores with a Hopper/Blackwell GPU: GPU kernels -> hopper-blackwell, host-side CPU kernels -> cpu (tier arm-sve, Neoverse V2).
+note | blackwell | "Blackwell" is ambiguous: datacenter SM100/SM103 (B200, B300, GB200) -> hopper-blackwell; consumer/workstation SM120 (RTX 50xx, RTX PRO 6000) -> small-nvidia. Both are searched; add the product name to narrow.
+note | a100 | A100/A30 (SM80) are covered by small-nvidia as the cp.async reference; Hopper/Blackwell-only features (TMA, wgmma, tcgen05) are in hopper-blackwell.
+
+# hardware outside the scope of this skill (a note is printed; routing is unaffected unless nothing else matched)
+oos | mi300, mi300x, mi250, mi355, rocm, hip, radeon, instinct, intel arc, sycl, tpu, gaudi, npu, hexagon, riscv, risc v, rvv, power9, power10, jetson, orin, maxwell, vulkan, opencl, metal shaders, apple gpu

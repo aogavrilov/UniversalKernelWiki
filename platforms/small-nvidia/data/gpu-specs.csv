@@ -1,0 +1,82 @@
+name,class,arch,cc,sms,fp32_cores,tensor_cores,mem_gb,mem_type,bus_bits,bw_gbs,l2_mb,tdp_w,boost_mhz,basis,notes
+Tesla P100 SXM2 16GB,datacenter,pascal,6.0,56,3584,0,16,HBM2,4096,732,4,300,1480,web,GP100; fast FP16 (half2 2x FP32); no tensor cores; 64 FP32 cores/SM
+Tesla P100 PCIe 16GB,datacenter,pascal,6.0,56,3584,0,16,HBM2,4096,732,4,250,1329,mixed,GP100; fast FP16 (half2)
+Tesla P100 PCIe 12GB,datacenter,pascal,6.0,48,3072,0,12,HBM2,3072,549,3,250,1329,web,GP100; 3 HBM2 stacks
+Tesla P40,datacenter,pascal,6.1,30,3840,0,24,GDDR5,384,345.6,3,250,1531,web,GP102; INT8 via dp4a; FP16 1/64 rate
+Tesla P4,datacenter,pascal,6.1,20,2560,0,8,GDDR5,256,192,2,75,1063,web,GP104; 50-75 W; INT8 via dp4a; FP16 1/64 rate
+Titan X (Pascal),gaming,pascal,6.1,28,3584,0,12,GDDR5X,384,480,3,250,1531,web,GP102
+Titan Xp,gaming,pascal,6.1,30,3840,0,12,GDDR5X,384,547.7,3,250,1582,knowledge,GP102
+GTX 1080 Ti,gaming,pascal,6.1,28,3584,0,11,GDDR5X,352,484,2.75,250,1582,web,GP102
+GTX 1080,gaming,pascal,6.1,20,2560,0,8,GDDR5X,256,320,2,180,1733,web,GP104
+GTX 1070 Ti,gaming,pascal,6.1,19,2432,0,8,GDDR5,256,256,2,180,1683,mixed,GP104
+GTX 1070,gaming,pascal,6.1,15,1920,0,8,GDDR5,256,256,2,150,1683,web,GP104
+GTX 1060 6GB,gaming,pascal,6.1,10,1280,0,6,GDDR5,192,192,1.5,120,1708,mixed,GP106
+GTX 1060 3GB,gaming,pascal,6.1,9,1152,0,3,GDDR5,192,192,1.5,120,1708,web,GP106
+GTX 1050 Ti,gaming,pascal,6.1,6,768,0,4,GDDR5,128,112,1,75,1392,mixed,GP107
+GTX 1050,gaming,pascal,6.1,5,640,0,2,GDDR5,128,112,1,75,1455,web,GP107
+Tesla V100 SXM2 32GB,datacenter,volta,7.0,80,5120,640,32,HBM2,4096,900,6,300,1530,web,GV100; 16GB variant also exists
+Tesla V100 PCIe 32GB,datacenter,volta,7.0,80,5120,640,32,HBM2,4096,900,6,250,1380,mixed,GV100; 16GB variant also exists
+Titan V,gaming,volta,7.0,80,5120,640,12,HBM2,3072,652.8,4.5,250,1455,knowledge,GV100
+Tesla T4,datacenter,turing,7.5,40,2560,320,16,GDDR6,256,320,4,70,1590,web,TU104; 70 W passive; INT8 130 TOPS / INT4 260 TOPS spec peaks
+Titan RTX,gaming,turing,7.5,72,4608,576,24,GDDR6,384,672,6,280,1770,mixed,TU102
+RTX 2080 Ti,gaming,turing,7.5,68,4352,544,11,GDDR6,352,616,5.5,250,1545,mixed,TU102; GeForce half-rate FP32 accumulate on tensor cores
+RTX 2080 Super,gaming,turing,7.5,48,3072,384,8,GDDR6,256,496,4,250,1815,mixed,TU104
+RTX 2080,gaming,turing,7.5,46,2944,368,8,GDDR6,256,448,4,215,1710,mixed,TU104
+RTX 2070 Super,gaming,turing,7.5,40,2560,320,8,GDDR6,256,448,4,215,1770,mixed,TU104
+RTX 2070,gaming,turing,7.5,36,2304,288,8,GDDR6,256,448,4,175,1620,mixed,TU106
+RTX 2060 Super,gaming,turing,7.5,34,2176,272,8,GDDR6,256,448,4,175,1650,mixed,TU106
+RTX 2060,gaming,turing,7.5,30,1920,240,6,GDDR6,192,336,3,160,1680,mixed,TU106
+GTX 1660 Ti,gaming,turing,7.5,24,1536,0,6,GDDR6,192,288,1.5,120,1770,mixed,TU116; NO tensor cores; dedicated FP16 units
+GTX 1660 Super,gaming,turing,7.5,22,1408,0,6,GDDR6,192,336,1.5,125,1785,mixed,TU116; NO tensor cores
+GTX 1660,gaming,turing,7.5,22,1408,0,6,GDDR5,192,192,1.5,120,1785,mixed,TU116; NO tensor cores
+GTX 1650 Super,gaming,turing,7.5,20,1280,0,4,GDDR6,128,192,1.5,100,1725,mixed,TU116; NO tensor cores
+GTX 1650,gaming,turing,7.5,14,896,0,4,GDDR5,128,128,1,75,1665,mixed,TU117; NO tensor cores
+A100 40GB,datacenter,ampere,8.0,108,6912,432,40,HBM2,5120,1555,40,400,1410,knowledge,GA100 (reference; not a small card); 164 KB smem/SM; 64 FP32 cores/SM
+A30,datacenter,ampere,8.0,56,3584,224,24,HBM2,3072,933.1,24,165,1440,web,GA100; 164 KB smem/SM
+A2,datacenter,ampere,8.6,10,1280,40,16,GDDR6,128,200,,60,1770,web,GA107; 40-60 W
+A10,datacenter,ampere,8.6,72,9216,288,24,GDDR6,384,600,6,150,1695,web,GA102
+A40,datacenter,ampere,8.6,84,10752,336,48,GDDR6,384,695.8,6,300,1740,web,GA102
+RTX A6000,workstation,ampere,8.6,84,10752,336,48,GDDR6,384,768,6,300,1800,mixed,GA102 full die; ECC
+RTX A5000,workstation,ampere,8.6,64,8192,256,24,GDDR6,384,768,6,230,1695,knowledge,GA102
+RTX A4000,workstation,ampere,8.6,48,6144,192,16,GDDR6,256,448,4,140,1560,knowledge,GA104; single-slot
+RTX A2000 12GB,workstation,ampere,8.6,26,3328,104,12,GDDR6,192,288,3,70,1200,knowledge,GA106
+RTX 3090 Ti,gaming,ampere,8.6,84,10752,336,24,GDDR6X,384,1008,6,450,1860,mixed,GA102
+RTX 3090,gaming,ampere,8.6,82,10496,328,24,GDDR6X,384,936,6,350,1695,mixed,GA102
+RTX 3080 Ti,gaming,ampere,8.6,80,10240,320,12,GDDR6X,384,912,6,350,1665,mixed,GA102
+RTX 3080 12GB,gaming,ampere,8.6,70,8960,280,12,GDDR6X,384,912,6,350,1710,mixed,GA102
+RTX 3080 10GB,gaming,ampere,8.6,68,8704,272,10,GDDR6X,320,760,5,320,1710,mixed,GA102
+RTX 3070 Ti,gaming,ampere,8.6,48,6144,192,8,GDDR6X,256,608,4,290,1770,mixed,GA104
+RTX 3070,gaming,ampere,8.6,46,5888,184,8,GDDR6,256,448,4,220,1725,mixed,GA104
+RTX 3060 Ti,gaming,ampere,8.6,38,4864,152,8,GDDR6,256,448,4,200,1665,mixed,GA104
+RTX 3060 12GB,gaming,ampere,8.6,28,3584,112,12,GDDR6,192,360,3,170,1777,mixed,GA106
+RTX 3050 8GB,gaming,ampere,8.6,20,2560,80,8,GDDR6,128,224,2,130,1777,mixed,GA106
+RTX 3050 6GB,gaming,ampere,8.6,18,2304,72,6,GDDR6,96,168,2,70,1470,mixed,GA107
+RTX 3080 Ti Laptop,gaming-laptop,ampere,8.6,58,7424,232,16,GDDR6,256,448,4,80-150,,knowledge,GA103; TGP set by laptop vendor
+RTX 3080 Laptop,gaming-laptop,ampere,8.6,48,6144,192,8/16,GDDR6,256,448,4,80-150,,web,GA104; bandwidth 384-448 GB/s depending on memory clock; TGP set by laptop vendor
+RTX 3070 Laptop,gaming-laptop,ampere,8.6,40,5120,160,8,GDDR6,256,448,4,80-125,,knowledge,GA104
+RTX 3060 Laptop,gaming-laptop,ampere,8.6,30,3840,120,6,GDDR6,192,336,3,60-115,,knowledge,GA106
+RTX 4090,gaming,ada,8.9,128,16384,512,24,GDDR6X,384,1008,72,450,2520,mixed,AD102 (96 MiB L2 on full die; 72 MB enabled)
+RTX 4080 Super,gaming,ada,8.9,80,10240,320,16,GDDR6X,256,736,64,320,2550,mixed,AD103
+RTX 4080,gaming,ada,8.9,76,9728,304,16,GDDR6X,256,716.8,64,320,2505,mixed,AD103
+RTX 4070 Ti Super,gaming,ada,8.9,66,8448,264,16,GDDR6X,256,672,48,285,2610,mixed,AD103
+RTX 4070 Ti,gaming,ada,8.9,60,7680,240,12,GDDR6X,192,504,48,285,2610,mixed,AD104
+RTX 4070 Super,gaming,ada,8.9,56,7168,224,12,GDDR6X,192,504,48,220,2475,mixed,AD104
+RTX 4070,gaming,ada,8.9,46,5888,184,12,GDDR6X,192,504,36,200,2475,mixed,AD104; later revision uses GDDR6
+RTX 4060 Ti,gaming,ada,8.9,34,4352,136,8/16,GDDR6,128,288,32,160,2535,mixed,AD106; PCIe x8
+RTX 4060,gaming,ada,8.9,24,3072,96,8,GDDR6,128,272,24,115,2460,mixed,AD107; PCIe x8
+RTX 4090 Laptop,gaming-laptop,ada,8.9,76,9728,304,16,GDDR6,256,576,64,80-150,,mixed,AD103; TGP set by laptop vendor
+RTX 4080 Laptop,gaming-laptop,ada,8.9,58,7424,232,12,GDDR6,192,432,48,80-150,,mixed,AD104
+RTX 4070 Laptop,gaming-laptop,ada,8.9,36,4608,144,8,GDDR6,128,256,32,35-115,,mixed,AD106
+RTX 4060 Laptop,gaming-laptop,ada,8.9,24,3072,96,8,GDDR6,128,256,24,35-115,,mixed,AD107
+L4,datacenter,ada,8.9,58,7424,240,24,GDDR6,192,300,48,72,2040,mixed,AD104; datasheet lists 240 tensor cores but 7424 cores = 58 SMs: verify SM count with deviceQuery
+L40,datacenter,ada,8.9,142,18176,568,48,GDDR6,384,864,96,300,2490,web,AD102
+L40S,datacenter,ada,8.9,142,18176,568,48,GDDR6,384,864,96,350,2520,mixed,AD102
+RTX 6000 Ada,workstation,ada,8.9,142,18176,568,48,GDDR6,384,960,96,300,2505,mixed,AD102
+RTX 5090,gaming,blackwell-consumer,12.0,170,21760,680,32,GDDR7,512,1792,96,575,2407,web,GB202; L2 listed as 98 MB by one source (= 98304 KB / 96 MiB)
+RTX 5080,gaming,blackwell-consumer,12.0,84,10752,336,16,GDDR7,256,960,64,360,2617,mixed,GB203
+RTX 5070 Ti,gaming,blackwell-consumer,12.0,70,8960,280,16,GDDR7,256,896,48,300,2452,mixed,GB203
+RTX 5070,gaming,blackwell-consumer,12.0,48,6144,192,12,GDDR7,192,672,48,250,2512,mixed,GB205
+RTX 5060 Ti,gaming,blackwell-consumer,12.0,36,4608,144,8/16,GDDR7,128,448,32,180,2572,mixed,GB206
+RTX 5060,gaming,blackwell-consumer,12.0,30,3840,120,8,GDDR7,128,448,32,145,2497,mixed,GB206
+RTX 5050,gaming,blackwell-consumer,12.0,20,2560,80,8,GDDR6,128,320,32,130,2572,knowledge,GB207; low confidence on L2
+RTX PRO 6000 Blackwell Workstation,workstation,blackwell-consumer,12.0,188,24064,752,96,GDDR7,512,1792,128,600,2617,knowledge,GB202 full die; low confidence

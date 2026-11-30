@@ -1,0 +1,47 @@
+# canonical: synonym, synonym, ...   (all lowercase; used by query.py --arch/--tag and keyword search)
+# Canonical names equal to a tag (avx2, avx512, amx, neon, sve, sme) also work for --arch: query.py tries x86-/arm- prefixes.
+# --- architecture tiers (x86)
+x86-avx2: x86-64-v3, haswell, broadwell, skylake, kaby lake, coffee lake, comet lake, zen1, zen 1, zen+, zen2, zen 2, zen3, zen 3, ryzen 1000, ryzen 3000, ryzen 5000, 1700, 3700x, 3950x, 5800x, 5950x, 5800x3d, 7742, 7763, 6700k, 9900k, 10900k, alder lake, raptor lake, 12900k, 13900k, 14900k, 13700h, meteor lake, 155h, arrow lake, 285k, lunar lake, 258v, panther lake, gracemont, lion cove, skymont
+x86-avx512: x86-64-v4, skylake-x, skylake-sp, skx, cascade lake, cascadelake, cooper lake, ice lake, icelake, tiger lake, tigerlake, rocket lake, rocketlake, 1165g7, 11900k, zen4, zen 4, zen5, zen 5, zen5c, zen 5c, ryzen 7000, ryzen 9000, 7950x, 7800x3d, 7950x3d, 9950x, 9800x3d, 9950x3d, 7840hs, 7945hx, hx 370, strix point, epyc 9004, epyc 9005, genoa, turin, 9654, 9755, 9965, threadripper 7000, 7980x, 7995wx, 6148, 8280, 8380
+x86-amx: sapphire rapids, sapphirerapids, spr, emerald rapids, emr, granite rapids, graniterapids, gnr, xeon 6, xeon max, 8480+, 8592+, 6980p, w9-3495x
+# --- architecture tiers (arm)
+arm-neon: asimd, armv8, apple m1, m1, m1 pro, m1 max, m1 ultra, m2, m2 pro, m2 max, m2 ultra, m3, m3 pro, m3 max, firestorm, avalanche, everest, graviton2, graviton 2, neoverse n1, n1, ampere altra, altra, cortex-a72, cortex-a76, raspberry pi 4, raspberry pi 5, rpi4, rpi5, pi 5, pi 4, snapdragon x, snapdragon x elite, x elite, x plus, x1e, oryon, oryon v1, windows on arm, copilot+ pc
+arm-sve: sve2, graviton3, graviton 3, graviton3e, graviton4, graviton 4, graviton5, graviton 5, neoverse v1, v1, neoverse v2, v2, neoverse v3, v3, neoverse n2, n2, grace, nvidia grace, cobalt, axion, cortex-x2, cortex-x3, cortex-x4, cortex-x925, x2 elite, x2e, x2 elite extreme, oryon v3, oryon gen 3
+arm-sme: sme2, streaming sve, apple m4, m4, m4 pro, m4 max, apple m5, m5, m5 pro, m5 max, apple amx
+# --- technology synonyms (canonical = tag)
+avx512: avx-512, avx512f, avx512bw, avx512vl, zmm
+avx2: avx2+fma
+avx-vnni: avxvnni, avx_vnni
+vnni: avx512_vnni, avx512vnni, vpdpbusd, vpdpwssd
+amx: tmul, tdpbf16ps, tdpbssd
+dotprod: sdot, udot
+i8mm: smmla, ummla, usmmla
+bf16: bfloat16, avx512_bf16, bfmmla, bfdot
+fp16: half, float16, avx512_fp16
+int8: i8, s8, u8, qint8
+sme: streaming mode, za
+gemm: matmul, matrix multiply, sgemm, dgemm, hgemm
+microkernel: micro-kernel, register tile, register blocking
+blocking: tiling, loop tiling, cache blocking
+memory-bound: bandwidth-bound, memory bound
+numa: nps, snc, sub-numa clustering
+openmp: omp, omp_num_threads
+smt: hyperthreading, hyper-threading, ht
+hybrid-cores: p-core, e-core, p/e cores, big.little, thread director
+denormals: denormal, subnormal, subnormals, ftz, daz
+fast-math: ffast-math
+auto-vectorization: autovectorization, auto-vectorize, vectorization
+intrinsics: intrinsic, immintrin, arm_neon.h, arm_sve.h
+cpuid: __builtin_cpu_supports, getauxval, hwcap
+compiler-flags: -march, -mcpu, -mtune, target_clones
+march: march=native, mcpu
+llm-inference: llm, gguf
+llama-cpp: llama.cpp, ggml
+non-temporal: nt store, streaming store, movnt
+huge-pages: hugepages, thp, transparent huge pages, madvise
+false-sharing: cache line bouncing
+cache-line: cacheline
+sigill: illegal instruction
+emulation: qemu, prism
+rosetta: rosetta 2
+power: pl1, pl2, tdp, ctdp

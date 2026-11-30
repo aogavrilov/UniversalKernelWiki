@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="360" viewBox="0 0 1200 360" role="img" aria-labelledby="title desc">
+  <title id="title">UniversalKernelWiki at a glance</title>
+  <desc id="desc">A hardware-aware search router points to NVIDIA and CPU knowledge bases. A separate static preflight helps review training code.</desc>
+  <rect x="0" y="0" width="1200" height="360" rx="18" fill="#101927"/>
+  <text x="44" y="39" font-family="Arial,sans-serif" font-size="12" letter-spacing="2" fill="#62d0c4">UNIVERSALKERNELWIKI</text>
+  <text x="44" y="72" font-family="Arial,sans-serif" font-size="25" font-weight="bold" fill="#f2f7fa">Find the right hardware guidance</text>
+  <text x="1155" y="68" text-anchor="end" font-family="Arial,sans-serif" font-size="13" fill="#a8becd">Search, inspect, and measure</text>
+  <path d="M44 91 H1156" stroke="#33495c"/>
+  <rect x="44" y="121" width="220" height="134" rx="10" fill="#1c3041" stroke="#38586a"/>
+  <rect x="44" y="121" width="4" height="134" rx="2" fill="#62d0c4"/>
+  <text x="65" y="149" font-family="Arial,sans-serif" font-size="11" letter-spacing="1" fill="#8eb2c2">ONE ENTRY POINT</text>
+  <text x="65" y="181" font-family="Arial,sans-serif" font-size="21" font-weight="bold" fill="#f2f7fa">Router</text>
+  <text x="65" y="208" font-family="Arial,sans-serif" font-size="13" fill="#bdced8">Hardware-aware search</text>
+  <text x="65" y="228" font-family="Arial,sans-serif" font-size="13" fill="#bdced8">across curated knowledge</text>
+  <path d="M264 188 H302 M302 149 V227 M302 149 H332 M302 188 H332 M302 227 H332" fill="none" stroke="#62d0c4" stroke-width="2"/>
+  <rect x="332" y="120" width="390" height="44" rx="8" fill="#1c3041" stroke="#38586a"/>
+  <text x="350" y="147" font-family="Arial,sans-serif" font-size="15" fill="#f2f7fa">NVIDIA Hopper / Blackwell</text>
+  <rect x="332" y="168" width="390" height="44" rx="8" fill="#1c3041" stroke="#38586a"/>
+  <text x="350" y="195" font-family="Arial,sans-serif" font-size="15" fill="#f2f7fa">NVIDIA Ampere / Ada / SM120</text>
+  <rect x="332" y="216" width="390" height="44" rx="8" fill="#1c3041" stroke="#38586a"/>
+  <text x="350" y="243" font-family="Arial,sans-serif" font-size="15" fill="#f2f7fa">x86-64 / Arm CPUs</text>
+  <rect x="753" y="121" width="403" height="139" rx="10" fill="#252e36" stroke="#695944"/>
+  <rect x="753" y="121" width="4" height="139" rx="2" fill="#e6b35a"/>
+  <text x="777" y="149" font-family="Arial,sans-serif" font-size="11" letter-spacing="1" fill="#e6b35a">BEFORE A TRAINING RUN</text>
+  <text x="777" y="181" font-family="Arial,sans-serif" font-size="20" font-weight="bold" fill="#f2f7fa">Static preflight</text>
+  <text x="777" y="209" font-family="Arial,sans-serif" font-size="13" fill="#bdced8">Review code and configuration</text>
+  <text x="777" y="230" font-family="Arial,sans-serif" font-size="13" fill="#bdced8">No project execution or GPU allocation</text>
+  <path d="M44 291 H1156" stroke="#33495c"/>
+  <text x="44" y="319" font-family="Arial,sans-serif" font-size="13" fill="#a8becd">Architecture-aware references  ·  Explicit evidence boundaries  ·  Offline tools</text>
+  <text x="1156" y="319" text-anchor="end" font-family="Arial,sans-serif" font-size="12" fill="#62d0c4">GPU + CPU</text>
+</svg>

@@ -1,0 +1,7 @@
+# Shell scripts need LF even when checked out on Windows.
+*.sh text eol=lf
+
+# Retained upstream assets and license texts are verified byte-for-byte.
+# Never rewrite their line endings: PROVENANCE and license manifests hash bytes.
+/platforms/hopper-blackwell/artifacts/** -text
+/THIRD_PARTY_LICENSES/** -text

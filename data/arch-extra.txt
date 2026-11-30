@@ -1,0 +1,13 @@
+# Extra --arch aliases for kw.py query, on top of the alias files of the platforms.   platform | canonical value passed to that platform | aliases
+# Cloud instance families name the GPU / CPU inside them (AWS unless noted).
+small-nvidia | sm70  | p3, p3dn
+small-nvidia | sm75  | g4dn
+small-nvidia | sm80  | p4d, p4de
+small-nvidia | sm86  | a10g, g5
+small-nvidia | sm89  | g6, g6e
+hopper-blackwell | sm90  | p5, p5e, p5en, a3-highgpu, a3-megagpu, a3-ultragpu
+hopper-blackwell | sm100 | b100, a4-highgpu
+cpu | arm-neon | c6g, m6g, r6g, t4g
+cpu | arm-sve  | c7g, m7g, r7g, c8g, m8g, r8g
+cpu | x86-avx512 | c6i, m6i, r6i, c7a, m7a, r7a
+cpu | x86-amx    | c7i, m7i, r7i, c8i, m8i

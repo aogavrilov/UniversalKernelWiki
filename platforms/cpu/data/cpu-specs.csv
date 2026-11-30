@@ -1,0 +1,66 @@
+name,class,vendor,uarch,arch,p_cores,e_cores,threads,fp32_flops_cycle,l1d_kb,l2_kb_core,l3_mb,mem_type,mem_channels,mem_bw_gbs,base_ghz,boost_ghz,tdp_w,basis,notes
+Ryzen 7 1700,desktop,AMD,Zen 1,x86-avx2,8,0,16,16,32,512,16,DDR4-2666,2,42.7,3.0,3.7,65,knowledge,AVX2 executes as two 128-bit halves; 2 CCX of 4 cores; 8 MB L3 per CCX
+Ryzen 7 3700X,desktop,AMD,Zen 2,x86-avx2,8,0,16,32,32,512,32,DDR4-3200,2,51.2,3.6,4.4,65,knowledge,1 CCD = 2 CCX x 4 cores with 16 MB L3 each
+Ryzen 9 3950X,desktop,AMD,Zen 2,x86-avx2,16,0,32,32,32,512,64,DDR4-3200,2,51.2,3.5,4.7,105,knowledge,2 CCD; traffic between CCDs goes through the I/O die
+Ryzen 7 5800X,desktop,AMD,Zen 3,x86-avx2,8,0,16,32,32,512,32,DDR4-3200,2,51.2,3.8,4.7,105,knowledge,single 8-core CCX; 32 MB L3 shared by all 8 cores
+Ryzen 9 5950X,desktop,AMD,Zen 3,x86-avx2,16,0,32,32,32,512,64,DDR4-3200,2,51.2,3.4,4.9,105,knowledge,2 CCD x 32 MB L3
+Ryzen 7 5800X3D,desktop,AMD,Zen 3,x86-avx2,8,0,16,32,32,512,96,DDR4-3200,2,51.2,3.4,4.5,105,knowledge,3D V-Cache: 96 MB L3
+Ryzen 9 7950X,desktop,AMD,Zen 4,x86-avx512,16,0,32,32,32,1024,64,DDR5-5200,2,83.2,4.5,5.7,170,mixed,AVX-512 runs as two 256-bit halves so FP32 peak equals AVX2; 2 CCD x 32 MB L3
+Ryzen 7 7800X3D,desktop,AMD,Zen 4,x86-avx512,8,0,16,32,32,1024,96,DDR5-5200,2,83.2,4.2,5.0,120,mixed,3D V-Cache: 96 MB L3
+Ryzen 9 7950X3D,desktop,AMD,Zen 4,x86-avx512,16,0,32,32,32,1024,128,DDR5-5200,2,83.2,4.2,5.7,120,mixed,V-Cache on one CCD only (96 MB) the other CCD has 32 MB; scheduler must pick the right CCD
+Ryzen 9 9950X,desktop,AMD,Zen 5,x86-avx512,16,0,32,64,48,1024,64,DDR5-5600,2,89.6,4.3,5.7,170,mixed,full 512-bit datapath on desktop; 2 CCD x 32 MB L3
+Ryzen 7 9800X3D,desktop,AMD,Zen 5,x86-avx512,8,0,16,64,48,1024,96,DDR5-5600,2,89.6,4.7,5.2,120,mixed,3D V-Cache: 96 MB L3
+Ryzen 9 9950X3D,desktop,AMD,Zen 5,x86-avx512,16,0,32,64,48,1024,128,DDR5-5600,2,89.6,4.3,5.7,170,mixed,V-Cache on one CCD (96 MB) plus 32 MB on the other
+Ryzen 7 7840HS,laptop,AMD,Zen 4,x86-avx512,8,0,16,32,32,1024,16,DDR5-5600 or LPDDR5X,2,89.6,3.8,5.1,35,knowledge,configurable TDP; bandwidth shown for 128-bit DDR5-5600
+Ryzen 9 7945HX,laptop,AMD,Zen 4,x86-avx512,16,0,32,32,32,1024,64,DDR5-5200,2,83.2,2.5,5.4,55,knowledge,desktop-class CCDs in a laptop; cTDP 55 W and up
+Ryzen AI 9 HX 370,laptop,AMD,Zen 5 + Zen 5c,x86-avx512,12,0,24,32,48,1024,24,LPDDR5X-8000,2,128.0,2.0,5.1,28,mixed,4 Zen 5 + 8 Zen 5c; FP units are 256-bit (2 FMA + 2 FADD ports) so AVX-512 is double-pumped: 32 FLOP/cycle; AMD now lists LPDDR5x-8000 (earlier 7500 = 120 GB/s); L3 split 16 MB + 8 MB
+EPYC 7742,server,AMD,Zen 2,x86-avx2,64,0,128,32,32,512,256,DDR4-3200,8,204.8,2.25,3.4,225,knowledge,16 CCX x 16 MB L3; NPS1/2/4
+EPYC 7763,server,AMD,Zen 3,x86-avx2,64,0,128,32,32,512,256,DDR4-3200,8,204.8,2.45,3.5,280,knowledge,8 CCD x 32 MB L3
+EPYC 9654,server,AMD,Zen 4,x86-avx512,96,0,192,32,32,1024,384,DDR5-4800,12,460.8,2.4,3.7,360,knowledge,12 CCD x 32 MB L3
+EPYC 9755,server,AMD,Zen 5,x86-avx512,128,0,256,64,48,1024,512,DDR5-6400,12,614.4,2.7,4.1,500,mixed,16 CCD x 32 MB L3
+EPYC 9965,server,AMD,Zen 5c,x86-avx512,192,0,384,64,48,1024,384,DDR5-6400,12,614.4,2.25,3.7,500,mixed,dense Zen 5c; 12 CCD x 16 cores
+Threadripper 7980X,workstation,AMD,Zen 4,x86-avx512,64,0,128,32,32,1024,256,DDR5-5200,4,166.4,3.2,5.1,350,knowledge,only 4 memory channels: bandwidth per core is low
+Threadripper PRO 7995WX,workstation,AMD,Zen 4,x86-avx512,96,0,192,32,32,1024,384,DDR5-5200,8,332.8,2.5,5.1,350,knowledge,8 memory channels
+Core i7-6700K,desktop,Intel,Skylake,x86-avx2,4,0,8,32,32,256,8,DDR4-2133,2,34.1,4.0,4.2,91,knowledge,2 FMA ports x 256-bit
+Core i9-9900K,desktop,Intel,Coffee Lake Refresh,x86-avx2,8,0,16,32,32,256,16,DDR4-2666,2,42.7,3.6,5.0,95,knowledge,
+Core i9-10900K,desktop,Intel,Comet Lake,x86-avx2,10,0,20,32,32,256,20,DDR4-2933,2,46.9,3.7,5.3,125,knowledge,
+Core i7-1165G7,laptop,Intel,Willow Cove,x86-avx512,4,0,8,32,48,1280,12,LPDDR4X-4266,2,68.3,2.8,4.7,28,knowledge,client AVX-512 has one 512-bit FMA unit so FP32 peak equals AVX2; AVX512-VNNI present
+Core i7-11800H,laptop,Intel,Willow Cove,x86-avx512,8,0,16,32,48,1280,24,DDR4-3200,2,51.2,2.3,4.6,45,mixed,Tiger Lake-H; clocks/cache/memory/TDP from Intel ARK (TDP 35-45 W configurable); client AVX-512 has one 512-bit FMA unit so FP32 peak equals AVX2; AVX512-VNNI present
+Core i9-11900K,desktop,Intel,Cypress Cove,x86-avx512,8,0,16,32,48,512,16,DDR4-3200,2,51.2,3.5,5.3,125,knowledge,client AVX-512 with one 512-bit FMA
+Core i9-12900K,desktop,Intel,Golden Cove + Gracemont,x86-avx2,8,8,24,32,48,1280,30,DDR5-4800,2,76.8,3.2,5.2,125,mixed,AVX-512 fused off (E-cores lack it); AVX-VNNI available; also boards with DDR4
+Core i9-13900K,desktop,Intel,Raptor Cove + Gracemont,x86-avx2,8,16,32,32,48,2048,36,DDR5-5600,2,89.6,3.0,5.8,125,mixed,no AVX-512
+Core i9-14900K,desktop,Intel,Raptor Cove + Gracemont,x86-avx2,8,16,32,32,48,2048,36,DDR5-5600,2,89.6,3.2,6.0,125,mixed,no AVX-512
+Core i7-13700H,laptop,Intel,Raptor Cove + Gracemont,x86-avx2,6,8,20,32,48,2048,24,DDR5-5200,2,83.2,2.4,5.0,45,knowledge,laptop sustained power is far below boost; LPDDR5 variants reach 102 GB/s
+Core Ultra 7 155H,laptop,Intel,Redwood Cove + Crestmont,x86-avx2,6,10,22,32,48,2048,24,LPDDR5X-7467,2,119.5,1.4,4.8,28,mixed,10 E-class cores = 8 E + 2 LP-E; no AVX-512; AVX-VNNI present
+Core Ultra 9 285K,desktop,Intel,Lion Cove + Skymont,x86-avx2,8,16,24,32,48,3072,36,DDR5-6400 CUDIMM,2,102.4,3.7,5.7,125,web,no Hyper-Threading; AVX-512 disabled; AVX-VNNI; 48 KB L0 + 192 KB mid-level data cache; 89.6 GB/s with DDR5-5600 UDIMM
+Core Ultra 7 258V,laptop,Intel,Lion Cove + Skymont,x86-avx2,4,4,8,32,48,2560,12,LPDDR5X-8533 on package,2,136.5,2.2,4.8,17,mixed,4 LP-E cores; no Hyper-Threading
+Core Ultra series 3 H (Panther Lake 16-core),laptop,Intel,Cougar Cove + Darkmont,x86-avx2,4,12,16,32,48,2560,18,LPDDR5X-9600,2,153.6,,,,web,4 P + 8 E + 4 LP-E; no Hyper-Threading; AVX-512 not listed; also DDR5-7200 variants; clocks vary by SKU
+Xeon Gold 6148,server,Intel,Skylake-SP,x86-avx512,20,0,40,64,32,1024,27.5,DDR4-2666,6,128.0,2.4,3.7,150,knowledge,2 AVX-512 FMA units; AVX-512 heavy license lowers clocks
+Xeon Platinum 8280,server,Intel,Cascade Lake,x86-avx512,28,0,56,64,32,1024,38.5,DDR4-2933,6,140.8,2.7,4.0,205,knowledge,first AVX512-VNNI
+Xeon Platinum 8380,server,Intel,Ice Lake-SP,x86-avx512,40,0,80,64,48,1280,60,DDR4-3200,8,204.8,2.3,3.4,270,knowledge,
+Xeon Platinum 8480+,server,Intel,Sapphire Rapids,x86-amx,56,0,112,64,48,2048,105,DDR5-4800,8,307.2,2.0,3.8,350,knowledge,AMX (bf16 + int8); sub-NUMA clustering option
+Xeon Platinum 8592+,server,Intel,Emerald Rapids,x86-amx,64,0,128,64,48,2048,320,DDR5-5600,8,358.4,1.9,3.9,350,knowledge,AMX (bf16 + int8)
+Xeon 6980P,server,Intel,Granite Rapids (Redwood Cove),x86-amx,128,0,256,64,48,2048,504,DDR5-6400,12,614.4,2.0,3.9,500,web,AMX with FP16; AVX512-FP16; MRDIMM-8800 reaches about 845 GB/s
+Xeon w9-3495X,workstation,Intel,Sapphire Rapids,x86-amx,56,0,112,64,48,2048,105,DDR5-4800,8,307.2,1.9,4.8,350,knowledge,AMX (bf16 + int8)
+Apple M1,laptop,Apple,Firestorm + Icestorm,arm-neon,4,4,8,32,128,,8,LPDDR4X-4266,,68.3,,3.2,,mixed,L2 12 MB shared per P cluster; 8 MB SLC; 128-byte cache lines; no SMT
+Apple M1 Pro,laptop,Apple,Firestorm + Icestorm,arm-neon,8,2,10,32,128,,24,LPDDR5-6400,,204.8,,3.2,,mixed,SLC 24 MB
+Apple M1 Max,laptop,Apple,Firestorm + Icestorm,arm-neon,8,2,10,32,128,,48,LPDDR5-6400,,409.6,,3.2,,mixed,SLC 48 MB; 400 GB/s class
+Apple M2,laptop,Apple,Avalanche + Blizzard,arm-neon,4,4,8,32,128,,8,LPDDR5-6400,,102.4,,3.5,,mixed,bf16 and i8mm added (Armv8.6)
+Apple M3,laptop,Apple,Everest + Sawtooth,arm-neon,4,4,8,32,128,,8,LPDDR5-6400,,102.4,,4.05,,mixed,
+Apple M3 Max,laptop,Apple,Everest + Sawtooth,arm-neon,12,4,16,32,128,,48,LPDDR5-6400,,409.6,,4.05,,mixed,16-core bin; the 14-core bin has 300 GB/s
+Apple M4,laptop,Apple,M4 P + E,arm-sme,4,6,10,32,128,,,LPDDR5X-7500,,120.0,,4.41,,web,Armv9.2-A; SME with 512-bit streaming vector length; no SVE outside streaming mode
+Apple M4 Pro,laptop,Apple,M4 P + E,arm-sme,10,4,14,32,128,,,LPDDR5X-8533,,273.0,,4.51,,web,14-core bin; 12-core bin has 8 P cores
+Apple M4 Max,laptop,Apple,M4 P + E,arm-sme,12,4,16,32,128,,,LPDDR5X-8533,,546.0,,4.51,,web,16-core bin; 14-core bin has 410 GB/s
+Apple M5,laptop,Apple,M5 super + efficiency,arm-sme,4,6,10,32,,,,LPDDR5X-9600,,153.6,,,,web,Armv9.2-A; Apple calls the top cores super cores; clocks not tabulated
+Apple M5 Pro,laptop,Apple,M5 super + performance,arm-sme,6,12,18,32,,,,LPDDR5X-9600,,307.0,,,,web,6 super + 12 performance cores (new mid tier); 15-core bin has 5 super
+Apple M5 Max,laptop,Apple,M5 super + performance,arm-sme,6,12,18,32,,,,LPDDR5X-9600,,614.0,,,,web,460 GB/s with the 32-core GPU bin and 614 GB/s with the 40-core GPU
+AWS Graviton2,cloud,Amazon,Neoverse N1,arm-neon,64,0,64,16,64,1024,32,DDR4-3200,8,204.8,2.5,2.5,,mixed,Armv8.2: dotprod and fp16 but no bf16 or i8mm; NEON only
+AWS Graviton3,cloud,Amazon,Neoverse V1,arm-sve,64,0,64,32,64,1024,,DDR5-4800,8,307.2,2.6,2.6,,mixed,SVE 256-bit; bf16 and i8mm
+AWS Graviton4,cloud,Amazon,Neoverse V2,arm-sve,96,0,96,32,64,2048,,DDR5-5600,12,537.6,2.8,2.8,,mixed,SVE2 128-bit; 2 MB L2 per core
+AWS Graviton5,cloud,Amazon,Neoverse V3,arm-sve,192,0,192,32,64,,,DDR5,12,,,3.3,,web,Armv9.2-A; GA 2026; SIMD widths and L2 not verified; FP32 FLOP/cycle assumed equal to V2
+NVIDIA Grace,server,NVIDIA,Neoverse V2,arm-sve,72,0,72,32,64,1024,114,LPDDR5X,,512.0,3.1,3.4,,mixed,SVE2 128-bit; up to about 0.5 TB/s with the 480 GB memory option
+Ampere Altra Q80-30,server,Ampere,Neoverse N1,arm-neon,80,0,80,16,64,1024,32,DDR4-3200,8,204.8,3.0,3.0,,mixed,NEON only; 32 MB system level cache
+Snapdragon X Elite X1E-80-100,laptop,Qualcomm,Oryon v1,arm-neon,12,0,12,32,96,,,LPDDR5X-8448,,135.2,3.4,4.0,23,web,Windows on Arm; NEON only (no SVE); 42 MB total cache = 3 x 12 MB cluster L2 + 6 MB; 3.4 GHz is the multi-thread boost (not a published base) and 4.0 GHz the dual-core boost; 23 W TDP unverified
+Snapdragon X2 Elite Extreme X2E-96-100,laptop,Qualcomm,Oryon v3,arm-sve,12,6,18,32,,,,LPDDR5X-9523,,228.6,,5.0,,mixed,12 prime + 6 performance cores; 53 MB cache; Oryon gen 3 adds SVE/SVE2 and an SME-compatible matrix engine per cluster (SME2 unconfirmed); boost is peak single-core
+Raspberry Pi 5,sbc,Broadcom,Cortex-A76,arm-neon,4,0,4,16,64,512,2,LPDDR4X-4267,,17.1,2.4,2.4,,knowledge,Armv8.2: dotprod and fp16; no bf16 or i8mm; 32-bit memory bus
+Raspberry Pi 4,sbc,Broadcom,Cortex-A72,arm-neon,4,0,4,,32,,0,LPDDR4-3200,,12.8,1.5,1.8,,knowledge,Armv8.0 only: no dotprod and no fp16 arithmetic; 1 MB L2 shared by the cluster

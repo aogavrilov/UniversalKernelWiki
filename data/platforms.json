@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "comment": "Registry of the platforms bundled in UniversalKernelWiki. Each platform is an unmodified wiki with its own scripts; scripts/kw.py routes between them.",
+  "platforms": {
+    "hopper-blackwell": {
+      "label": "NVIDIA Hopper (SM90) and datacenter Blackwell (SM100/SM103)",
+      "dir": "platforms/hopper-blackwell",
+      "aliases": ["hb", "hopper", "dc", "datacenter", "blackwell-dc"],
+      "env": "BLACKWELL_WIKI_ROOT",
+      "arch_flag": "--architecture",
+      "types": ["hardware", "technique", "pattern", "kernel", "language", "migration", "pr", "blog", "doc", "contest"],
+      "type_map": {"troubleshooting": "pattern"},
+      "query": "query.py",
+      "get": "get_page.py",
+      "grep": "grep_wiki.py",
+      "validate": "validate.py",
+      "get_flags": {"frontmatter-only": "--frontmatter-only", "body-only": "--body-only", "follow": "--follow-sources", "include-code": "--include-code"},
+      "evidence": "PR-sourced corpus: ~990 source pages (PRs, docs, blogs, contests), 37 verbatim code bundles pinned to upstream SHAs, confidence ladder verified > source-reported > inferred > experimental."
+    },
+    "small-nvidia": {
+      "label": "NVIDIA Pascal to Ada and consumer Blackwell (SM60/61/70/75/80/86/89/120)",
+      "dir": "platforms/small-nvidia",
+      "aliases": ["small", "legacy", "gpu-small", "consumer", "geforce"],
+      "env": "SMALLGPU_WIKI_ROOT",
+      "arch_flag": "--arch",
+      "types": ["hardware", "technique", "pattern", "troubleshooting"],
+      "type_map": {},
+      "query": "query.py",
+      "get": "get_page.py",
+      "grep": "grep_wiki.py",
+      "validate": "validate.py",
+      "info": "gpu_info.py",
+      "get_flags": {"frontmatter-only": "--frontmatter-only", "follow": "--follow-links"},
+      "evidence": "Curated synthesis, nothing benchmarked on hardware; spec table of ~80 cards with a basis column."
+    },
+    "cpu": {
+      "label": "CPUs: x86-64 (AVX2/AVX-512/AMX) and AArch64 (NEON/SVE/SME)",
+      "dir": "platforms/cpu",
+      "aliases": ["cpu", "x86", "arm", "aarch64"],
+      "env": "CPU_WIKI_ROOT",
+      "arch_flag": "--arch",
+      "types": ["hardware", "technique", "pattern", "troubleshooting"],
+      "type_map": {},
+      "query": "query.py",
+      "get": "get_page.py",
+      "grep": "grep_wiki.py",
+      "validate": "validate.py",
+      "info": "cpu_info.py",
+      "detect": "detect_cpu.py",
+      "get_flags": {"frontmatter-only": "--frontmatter-only", "follow": "--follow-links"},
+      "evidence": "Curated synthesis plus 17 executed example programs (x86 natively on one Sapphire Rapids-class VM; Arm under QEMU, correctness only); 64-CPU spec table."
+    }
+  },
+  "bridge": {
+    "label": "Cross-platform pages (selection, ladders, formats, roofline, porting)",
+    "dir": "bridge",
+    "aliases": ["bridge", "cross"]
+  }
+}

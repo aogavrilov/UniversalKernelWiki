@@ -1,0 +1,582 @@
+{
+  "collection_scope": "Original artifact corpus: 37 provenance files / 34 unique repo@ref references. The public edition retains 32 bundles / 29 unique repo@ref references; five NVIDIA/CUTLASS bundles are omitted.",
+  "collection_method": "gh api repos/<repo>/contents/<filename>?ref=<pinned-sha>; decoded base64 bytes and verified SHA-256",
+  "original_provenance_files": 37,
+  "original_unique_references": 34,
+  "retained_bundles": 32,
+  "excluded_bundles": 5,
+  "references": [
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "Dao-AILab/flash-attention",
+      "ref": "a5a75274",
+      "source_url": "https://github.com/Dao-AILab/flash-attention/blob/a5a75274/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "dao-ailab--flash-attention/8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73/LICENSE",
+        "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flash-attention/PR-1236/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "Dao-AILab/flash-attention",
+      "ref": "f219c89c",
+      "source_url": "https://github.com/Dao-AILab/flash-attention/blob/f219c89c/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "dao-ailab--flash-attention/8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73/LICENSE",
+        "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flash-attention/PR-2441/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "deepseek-ai/DeepGEMM",
+      "ref": "7f2a703e",
+      "source_url": "https://github.com/deepseek-ai/DeepGEMM/blob/7f2a703e/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "deepseek-ai--deepgemm/6c73a30c14a2938abaa6afe98ebb19e6d81dac5bd4ace0cb05c61c20afa37b85/LICENSE",
+        "sha256": "6c73a30c14a2938abaa6afe98ebb19e6d81dac5bd4ace0cb05c61c20afa37b85"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/deepgemm/PR-304/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "deepseek-ai/DeepGEMM",
+      "ref": "891d57b4db1071624b5c8fa0d1e51cb317fa709f",
+      "source_url": "https://github.com/deepseek-ai/DeepGEMM/blob/891d57b4db1071624b5c8fa0d1e51cb317fa709f/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "deepseek-ai--deepgemm/6c73a30c14a2938abaa6afe98ebb19e6d81dac5bd4ace0cb05c61c20afa37b85/LICENSE",
+        "sha256": "6c73a30c14a2938abaa6afe98ebb19e6d81dac5bd4ace0cb05c61c20afa37b85"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/kernels/deepgemm/full/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "18804cd5",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/cb67c224f503e0a063908950b12f89a7280c6e527dcffac972aa114e4bf3c5de/LICENSE",
+        "sha256": "cb67c224f503e0a063908950b12f89a7280c6e527dcffac972aa114e4bf3c5de"
+      },
+      "notice": {
+        "filename": "NOTICE",
+        "path": "flashinfer-ai--flashinfer/90bb9e1dec06f26a34f8f8ce98c53ded10b4fd8e1a9e91e2360e6be354e81db3/NOTICE",
+        "sha256": "90bb9e1dec06f26a34f8f8ce98c53ded10b4fd8e1a9e91e2360e6be354e81db3",
+        "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/NOTICE"
+      },
+      "notice_referenced_licenses": [
+        {
+          "source_path": "licenses/LICENSE.cutlass.txt",
+          "filename": "LICENSE.cutlass.txt",
+          "path": "flashinfer-ai--flashinfer/6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233/LICENSE.cutlass.txt",
+          "sha256": "6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/licenses/LICENSE.cutlass.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.flashattention3.txt",
+          "filename": "LICENSE.flashattention3.txt",
+          "path": "flashinfer-ai--flashinfer/8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73/LICENSE.flashattention3.txt",
+          "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/licenses/LICENSE.flashattention3.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.fmt.txt",
+          "filename": "LICENSE.fmt.txt",
+          "path": "flashinfer-ai--flashinfer/825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8/LICENSE.fmt.txt",
+          "sha256": "825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/licenses/LICENSE.fmt.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.spdlog.txt",
+          "filename": "LICENSE.spdlog.txt",
+          "path": "flashinfer-ai--flashinfer/c703fb8266409f5660523b307bbefd2bc8d7b92c848d0b973e6dd8640a5389f7/LICENSE.spdlog.txt",
+          "sha256": "c703fb8266409f5660523b307bbefd2bc8d7b92c848d0b973e6dd8640a5389f7",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/18804cd5/licenses/LICENSE.spdlog.txt",
+          "status": "verified_notice_referenced"
+        }
+      ],
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-2387/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "2f01a9a3",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/2f01a9a3/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4/LICENSE",
+        "sha256": "d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-1117/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "5751fc68",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/5751fc68/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4/LICENSE",
+        "sha256": "d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-982/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "890df95b",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/890df95b/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4/LICENSE",
+        "sha256": "d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-1025/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "893172c1",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/893172c1/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4/LICENSE",
+        "sha256": "d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-983/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "9a05c92a",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/9a05c92a/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4/LICENSE",
+        "sha256": "d4b8eb93aecacd9bb4979d30248b437ef0812d2e85a8728e1fe12fb36eec09b4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/kernels/warp-specialization/full/PROVENANCE.yaml",
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-1039/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "flashinfer-ai/flashinfer",
+      "ref": "f3ea938d",
+      "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "flashinfer-ai--flashinfer/cb67c224f503e0a063908950b12f89a7280c6e527dcffac972aa114e4bf3c5de/LICENSE",
+        "sha256": "cb67c224f503e0a063908950b12f89a7280c6e527dcffac972aa114e4bf3c5de"
+      },
+      "notice": {
+        "filename": "NOTICE",
+        "path": "flashinfer-ai--flashinfer/49704f93323445bf5b5f8471dcf33060807677dfe1a3d5d579217b8390947f01/NOTICE",
+        "sha256": "49704f93323445bf5b5f8471dcf33060807677dfe1a3d5d579217b8390947f01",
+        "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/NOTICE"
+      },
+      "notice_referenced_licenses": [
+        {
+          "source_path": "licenses/LICENSE.cutlass.txt",
+          "filename": "LICENSE.cutlass.txt",
+          "path": "flashinfer-ai--flashinfer/6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233/LICENSE.cutlass.txt",
+          "sha256": "6fc6ad419e4d26571a14c7c4d26b65345865c20dd8686ddcf5e8673f54d3d233",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/licenses/LICENSE.cutlass.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.flashattention3.txt",
+          "filename": "LICENSE.flashattention3.txt",
+          "path": "flashinfer-ai--flashinfer/8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73/LICENSE.flashattention3.txt",
+          "sha256": "8c9ccb96c065e706135b6cbad279b721da6156e51f3a5f27c6b3329af9416d73",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/licenses/LICENSE.flashattention3.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.fmt.txt",
+          "filename": "LICENSE.fmt.txt",
+          "path": "flashinfer-ai--flashinfer/825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8/LICENSE.fmt.txt",
+          "sha256": "825c9324e70f8c839c8ba910543dd4a7daee243b86ef960594c11381a19980b8",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/licenses/LICENSE.fmt.txt",
+          "status": "verified_notice_referenced"
+        },
+        {
+          "source_path": "licenses/LICENSE.spdlog.txt",
+          "filename": "LICENSE.spdlog.txt",
+          "path": "flashinfer-ai--flashinfer/c703fb8266409f5660523b307bbefd2bc8d7b92c848d0b973e6dd8640a5389f7/LICENSE.spdlog.txt",
+          "sha256": "c703fb8266409f5660523b307bbefd2bc8d7b92c848d0b973e6dd8640a5389f7",
+          "source_url": "https://github.com/flashinfer-ai/flashinfer/blob/f3ea938d/licenses/LICENSE.spdlog.txt",
+          "status": "verified_notice_referenced"
+        }
+      ],
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/flashinfer/PR-1850/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cccl",
+      "ref": "25523da2",
+      "source_url": "https://github.com/NVIDIA/cccl/blob/25523da2/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "nvidia--cccl/01b767dcd7d36f42efb608076741cf83f154a995e198028cb698aadc3a43b63b/LICENSE",
+        "sha256": "01b767dcd7d36f42efb608076741cf83f154a995e198028cb698aadc3a43b63b"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cccl/PR-3559/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cccl",
+      "ref": "3fb05826",
+      "source_url": "https://github.com/NVIDIA/cccl/blob/3fb05826/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "nvidia--cccl/f96f51edda77fb9897de29d924d615e6bd153f4969db85fc6b7a22d7a624631e/LICENSE",
+        "sha256": "f96f51edda77fb9897de29d924d615e6bd153f4969db85fc6b7a22d7a624631e"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cccl/PR-6152/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "06e560d9",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/06e560d9/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/42fec630f410aa308f70a51a89fadcd19586fa620f9831a32bee528a9a10000e/LICENSE.txt",
+        "sha256": "42fec630f410aa308f70a51a89fadcd19586fa620f9831a32bee528a9a10000e"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2161/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "0e026982",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/0e026982/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2466/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "1cfbb53a",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/1cfbb53a/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/7bc733829f16663593865344541c6dcc433beb6b6b555c8f86a43e9b399993cf/LICENSE.txt",
+        "sha256": "7bc733829f16663593865344541c6dcc433beb6b6b555c8f86a43e9b399993cf"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2995/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "26b74500",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/26b74500/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2378/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "3f4c086d",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/3f4c086d/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2881/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "84a27b39",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/84a27b39/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2492/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "8c524595",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/8c524595/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/7bc733829f16663593865344541c6dcc433beb6b6b555c8f86a43e9b399993cf/LICENSE.txt",
+        "sha256": "7bc733829f16663593865344541c6dcc433beb6b6b555c8f86a43e9b399993cf"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2921/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "9baa06dd",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/9baa06dd/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2472/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "9ca7e877",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/9ca7e877/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d/LICENSE.txt",
+        "sha256": "80a7a18b73d41f64dd9ca881af35938f8de88b18c728703251f4c94d1299884d"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2599/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/cutlass",
+      "ref": "ca4fdbea",
+      "source_url": "https://github.com/NVIDIA/cutlass/blob/ca4fdbea/LICENSE.txt",
+      "license": {
+        "filename": "LICENSE.txt",
+        "path": "nvidia--cutlass/42fec630f410aa308f70a51a89fadcd19586fa620f9831a32bee528a9a10000e/LICENSE.txt",
+        "sha256": "42fec630f410aa308f70a51a89fadcd19586fa620f9831a32bee528a9a10000e"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/cutlass/PR-2139/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "NVIDIA/TensorRT-LLM",
+      "ref": "897c4bff",
+      "source_url": "https://github.com/NVIDIA/TensorRT-LLM/blob/897c4bff/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "nvidia--tensorrt-llm/070e809a9a9ec72a69d94ef85b524e652e662febaa29ef7f18288b4634df41a9/LICENSE",
+        "sha256": "070e809a9a9ec72a69d94ef85b524e652e662febaa29ef7f18288b4634df41a9"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/tensorrt-llm/PR-13340/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "sgl-project/sglang",
+      "ref": "5638d40f",
+      "source_url": "https://github.com/sgl-project/sglang/blob/5638d40f/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "sgl-project--sglang/1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747/LICENSE",
+        "sha256": "1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/sglang/PR-22079/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "sgl-project/sglang",
+      "ref": "5bdc07d9",
+      "source_url": "https://github.com/sgl-project/sglang/blob/5bdc07d9/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "sgl-project--sglang/1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747/LICENSE",
+        "sha256": "1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/kernels/gated-delta-net/full/PROVENANCE.yaml",
+        "platforms/hopper-blackwell/artifacts/prs/sglang/PR-21019/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "sgl-project/sglang",
+      "ref": "f273ba1c",
+      "source_url": "https://github.com/sgl-project/sglang/blob/f273ba1c/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "sgl-project--sglang/1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747/LICENSE",
+        "sha256": "1495e1e757ef4d0925a2350563cf5754bb23c51701a8ec4fb3c5cdcbedae6747"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/sglang/PR-21203/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "vllm-project/vllm",
+      "ref": "a1257fd1",
+      "source_url": "https://github.com/vllm-project/vllm/blob/a1257fd1/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "vllm-project--vllm/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/prs/vllm/PR-34597/PROVENANCE.yaml"
+      ]
+    },
+    {
+      "scope": "retained bundle",
+      "upstream_repo": "vllm-project/vllm",
+      "ref": "ed7a29d9",
+      "source_url": "https://github.com/vllm-project/vllm/blob/ed7a29d9/LICENSE",
+      "license": {
+        "filename": "LICENSE",
+        "path": "vllm-project--vllm/c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4/LICENSE",
+        "sha256": "c71d239df91726fc519c6eb72d318ec65820627232b2f796219e87dcf35d0ab4"
+      },
+      "notice": null,
+      "notice_referenced_licenses": null,
+      "status": "verified",
+      "provenance": [
+        "platforms/hopper-blackwell/artifacts/kernels/epilogue-fusion/full/PROVENANCE.yaml",
+        "platforms/hopper-blackwell/artifacts/prs/vllm/PR-16032/PROVENANCE.yaml"
+      ]
+    }
+  ]
+}
