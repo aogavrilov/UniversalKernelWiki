@@ -1,3 +1,7 @@
+# This repository contains audited source snapshots and byte-level digests.
+# Preserve all tracked bytes across platforms unless a path opts in below.
+* -text
+
 # Shell scripts need LF even when checked out on Windows.
 *.sh text eol=lf
 
