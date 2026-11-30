@@ -10,12 +10,10 @@ UniversalKernelWiki brings together three specialist wikis, routes a question to
 
 ## What it covers
 
-| Area | Platforms | What you get |
-| --- | --- | --- |
-| NVIDIA data-center GPUs | Hopper SM90; data-center Blackwell SM100 / SM103 | H100, H200, H20, GH200, B200, B300, GB200, GB300 guidance, plus an audited retained-source corpus |
-| NVIDIA smaller and client GPUs | Pascal through Ada; consumer/workstation Blackwell SM120 | P100, V100, T4, A100, L4, RTX 20/30/40/50 series, and laptops |
-| CPUs | x86-64 and AArch64 | AVX2, AVX-512, VNNI, AMX, NEON, SVE, and SME material for Intel, AMD, Apple, Arm/Neoverse, Graviton, Grace, Snapdragon X, and Raspberry Pi families |
-| Shared decision support | GPU and CPU | Platform selection, rooflines, decode ceilings, quantization, SIMT-to-SIMD translation, porting, and Grace-superchip context |
+- **NVIDIA Hopper and data-center Blackwell** — SM90, SM100 and SM103 guidance for H100, H200, H20, GH200, B200, B300, GB200 and GB300, with an audited retained-source corpus.
+- **NVIDIA Pascal through Ada and client Blackwell** — P100, V100, T4, A100, L4, RTX 20/30/40/50 series, workstations and laptops, including SM120.
+- **x86-64 and AArch64 CPUs** — AVX2, AVX-512, VNNI, AMX, NEON, SVE and SME material across Intel, AMD, Apple, Arm/Neoverse, Graviton, Grace, Snapdragon X and Raspberry Pi families.
+- **Cross-platform guidance** — platform selection, rooflines, decode ceilings, quantization, SIMT-to-SIMD translation, porting and Grace-superchip context.
 
 The command-line router is deliberately small: it selects likely platform pages, searches them, reads a page safely from inside the skill tree, and queries the included specification tables. The root [SKILL.md](SKILL.md) is the agent-facing entry point.
 
